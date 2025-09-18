@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chicago RealEstate | Homes for Sale in Chicago</title>
+  <meta name="description" content="Discover Chicago RealEstate — your trusted real estate company helping buyers, sellers, and renters find prime homes for sale in Chicago." />
+  <meta name="keywords" content="Chicago real estate, homes for sale in Chicago, buy or sell property Chicago, trusted real estate agents in Chicago" />
+
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Styles -->
+  <style>
+    .hero {
+      background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+                  url('https://images.unsplash.com/photo-1505761671935-60b3a7427bad?q=80&w=1600&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+
+<body class="antialiased bg-gray-50 text-gray-800">
+
+  <!-- HERO Section -->
+  <section class="hero text-white relative">
+    <div class="bg-black bg-opacity-70">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 py-16 text-center">
+
+      <!-- Top Row -->
+        <div class="flex flex-row items-center justify-between mb-10 w-full">
+        <!-- Logo + Name stacked -->
+        <div class="flex flex-col items-center">
+            <img src="images/logo.webp" alt="DreamHomes Logo" class="h-14 w-14 object-contain rounded-full shadow-lg mb-2">
+            <span class="text-xl font-bold text-pink-500">DreamHomes</span>
+        </div>
+
+        <!-- Heading -->
+        <h1 class="text-xl sm:text-2xl md:text-4xl lg:text-4xl font-bold text-pink-400 animate-bounce text-center">
+            🔥 Hot Deals for November 🔥
+        </h1>
+
+        <!-- Sign Up Button -->
+        <a href="#signup" class="bg-pink-600 text-white px-6 py-2 rounded-full font-semibold shadow hover:bg-pink-700 transition">
+            Sign Up
+        </a>
+        </div>
+
+
+        <!-- Sub Heading -->
+        <h2 class="text-3xl md:text-4xl font-bold">Chicago Real Estate</h2>
+        <p class="mt-4 text-lg max-w-2xl mx-auto">
+          Find, Buy, or Sell Your Home in Chicago with Trusted Real Estate Agents
+        </p>
+
+        <!-- CTA -->
+        <a href="#contact" class="mt-8 inline-block px-6 py-3 bg-red-500 hover:bg-red-600 text-white font-semibold rounded-lg shadow">
+          Start Your Search Before the Offer Ends
+        </a>
+
+        <!-- Countdown -->
+        <div class="flex justify-center mt-10 mb-12">
+          <div class="bg-white text-pink-700 px-6 py-3 rounded-full text-xl font-bold shadow-lg">
+            Offer Ends In: <span id="countdown" class="ml-2"></span>
+          </div>
+        </div>
+
+        <!-- Notice -->
+        <p class="text-lg mb-8 font-medium animate-pulse">
+          Limited-time offers — act fast before time runs out!
+        </p>
+
+        <!-- Units Grid -->
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+
+          <!-- Card 1 -->
+          <div class="bg-white rounded-lg overflow-hidden shadow hover:scale-105 hover:shadow-2xl transform transition duration-300 relative">
+            <img src="images/2 bed room.webp" alt="Modern 2-Bedroom Condo in Downtown Chicago" class="w-full">
+            <span class="absolute top-2 left-2 bg-pink-600 text-white text-xs px-3 py-1 rounded-full animate-pulse">For Sale</span>
+            <div class="p-3">
+              <h3 class="font-semibold text-lg">2-Bedroom Condo</h3>
+              <p class="text-sm text-gray-600">Downtown Chicago · $450,000</p>
+              <button class="mt-3 w-full bg-pink-600 text-white py-2 rounded-lg font-semibold hover:bg-pink-700 transition">Book Viewing</button>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-white rounded-lg overflow-hidden shadow hover:scale-105 hover:shadow-2xl transform transition duration-300 relative">
+            <img src="images/3-bedroom-apartment-lincoln-park.webp" alt="Luxury Apartment in Lincoln Park" class="w-full">
+            <span class="absolute top-2 left-2 bg-green-600 text-white text-xs px-3 py-1 rounded-full animate-pulse">For Rent</span>
+            <div class="p-4">
+              <h3 class="font-semibold text-lg">Luxury Apartment</h3>
+              <p class="text-sm text-gray-600">Lincoln Park · $2,500/mo</p>
+              <button class="mt-3 w-full bg-green-600 text-white py-2 rounded-lg font-semibold hover:bg-green-700 transition">Reserve Now</button>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-white rounded-lg overflow-hidden shadow hover:scale-105 hover:shadow-2xl transform transition duration-300 relative">
+            <img src="images/3 bedroom.webp" alt="3-Bedroom Family Home in South Loop" class="w-full">
+            <span class="absolute top-2 left-2 bg-pink-600 text-white text-xs px-3 py-1 rounded-full animate-pulse">For Sale</span>
+            <div class="p-4">
+              <h3 class="font-semibold text-lg">3-Bedroom Family Home</h3>
+              <p class="text-sm text-gray-600">South Loop · $670,000</p>
+              <button class="mt-3 w-full bg-pink-600 text-white py-2 rounded-lg font-semibold hover:bg-pink-700 transition">Get Offer</button>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bg-white rounded-lg overflow-hidden shadow hover:scale-105 hover:shadow-2xl transform transition duration-300 relative">
+            <img src="images/3-bedroom-penthouse-apartment-living-dining-kitchen.webp" alt="Luxury Penthouse Suite in Gold Coast" class="w-full">
+            <span class="absolute top-2 left-2 bg-blue-600 text-white text-xs px-3 py-1 rounded-full animate-pulse">Featured</span>
+            <div class="p-4">
+              <h3 class="font-semibold text-lg">Penthouse Suite</h3>
+              <p class="text-sm text-gray-600">Gold Coast · $1.2M</p>
+              <button class="mt-3 w-full bg-blue-600 text-white py-2 rounded-lg font-semibold hover:bg-blue-700 transition">Claim Deal</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Countdown Script -->
+  <script>
+    const countDownDate = new Date("Nov 30, 2025 23:59:59").getTime();
+    const countdownFunction = setInterval(() => {
+      const now = new Date().getTime();
+      const distance = countDownDate - now;
+      const countdownEl = document.getElementById("countdown");
+
+      if (distance < 0) {
+        clearInterval(countdownFunction);
+        countdownEl.innerHTML = "Expired";
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      countdownEl.innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+    }, 1000);
+  </script>
+
+  <!-- CONTACT FORM -->
+  <section id="contact" class="max-w-4xl mx-auto px-6 py-16">
+    <div class="bg-white shadow-lg rounded-xl p-8">
+      <h2 class="text-2xl font-bold text-center">Get in Touch</h2>
+      <p class="mt-2 text-gray-600 text-center">Fill in your details to connect with Chicago’s most reliable real estate agents.</p>
+      
+      <form class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4" onsubmit="event.preventDefault(); alert('Form submitted');">
+        <input type="text" placeholder="Full Name" class="px-4 py-3 border rounded-lg focus:ring-2 focus:ring-red-200" required>
+        <input type="tel" placeholder="Phone Number" class="px-4 py-3 border rounded-lg focus:ring-2 focus:ring-red-200" required>
+        <input type="email" placeholder="Email Address" class="px-4 py-3 border rounded-lg md:col-span-2 focus:ring-2 focus:ring-red-200" required>
+        <select class="px-4 py-3 border rounded-lg focus:ring-2 focus:ring-red-200">
+          <option>Buying</option>
+          <option>Selling</option>
+          <option>Renting</option>
+        </select>
+        <input type="text" placeholder="Budget (e.g. $500,000)" class="px-4 py-3 border rounded-lg focus:ring-2 focus:ring-red-200">
+        <button type="submit" class="md:col-span-2 px-6 py-3 bg-red-500 text-white font-semibold rounded-lg hover:bg-red-600">
+          Submit
+        </button>
+      </form>
+    </div>
+
+    <!-- Call & WhatsApp -->
+    <div class="flex justify-center gap-6 mt-12 flex-wrap">
+      <a href="tel:+254700000000" class="flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-full shadow hover:bg-blue-700 transition">
+        <i class="fas fa-phone-alt text-xl"></i>
+      </a>
+      <a href="https://wa.me/254700000000" target="_blank" class="flex items-center gap-2 bg-green-500 text-white px-6 py-3 rounded-full shadow hover:bg-green-600 transition">
+        <i class="fab fa-whatsapp text-xl"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-2xl font-bold text-center">Why Choose Chicago RealEstate?</h2>
+    <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-xl shadow text-center">
+        <h3 class="font-semibold">Local Experts</h3>
+        <p class="mt-2 text-sm">Agents who know every neighborhood, school, and investment hotspot.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow text-center">
+        <h3 class="font-semibold">Prime Listings</h3>
+        <p class="mt-2 text-sm">Access Chicago’s top homes for sale and hidden opportunities.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow text-center">
+        <h3 class="font-semibold">Smooth Process</h3>
+        <p class="mt-2 text-sm">From your first search to closing — we make it seamless and stress-free.</p>
+      </div>
+    </div>
+  </section>
+  <!-- Stats Section -->
+<section class="bg-gray-50 py-16">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-10 text-center">
+    <!-- Visitors -->
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
+      <div class="text-black text-5xl mb-4">👥</div>
+      <h3 class="text-3xl font-bold">30K+</h3>
+      <p class="text-gray-600">Total Visitors</p>
+    </div>
+    <!-- Unit Purchases -->
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
+      <div class="text-black text-5xl mb-4">🏘️</div>
+      <h3 class="text-3xl font-bold">1K+</h3>
+      <p class="text-gray-600">Units Purchased</p>
+    </div>
+    <!-- Years in Business -->
+    <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
+      <div class="text-black text-5xl mb-4">⏳</div>
+      <h3 class="text-3xl font-bold">3+</h3>
+      <p class="text-gray-600">Years in Business</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- FEATURED PROPERTIES -->
+  <section class="bg-gray-100 py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-2xl font-bold text-center">Featured Homes for Sale in Chicago</h2>
+      <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="bg-white shadow rounded-lg overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop" alt="Property" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Modern Condo — Downtown</h3>
+            <p class="text-sm text-gray-600">2 Beds • 2 Baths • $550,000</p>
+          </div>
+        </div>
+
+        <div class="bg-white shadow rounded-lg overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c?q=80&w=1200&auto=format&fit=crop" alt="Property" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Family Home — Lincoln Park</h3>
+            <p class="text-sm text-gray-600">4 Beds • 3 Baths • $1,200,000</p>
+          </div>
+        </div>
+
+        <div class="bg-white shadow rounded-lg overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?q=80&w=1200&auto=format&fit=crop" alt="Property" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Investment Unit — South Loop</h3>
+            <p class="text-sm text-gray-600">1 Bed • 1 Bath • $310,000</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-2xl font-bold text-center">What Our Clients Say</h2>
+    <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <div class="bg-white p-6 rounded-lg shadow">
+        <p>“Chicago RealEstate made buying our first home simple and enjoyable. Highly recommend!”</p>
+        <p class="mt-2 text-sm text-gray-600">— Amanda L.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow">
+        <p>“I sold my condo quickly and for a great price. Professional and reliable team.”</p>
+        <p class="mt-2 text-sm text-gray-600">— James W.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="bg-white py-16">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-2xl font-bold">About Chicago RealEstate</h2>
+      <p class="mt-4 text-gray-600">
+        At Chicago RealEstate, we specialize in helping buyers, sellers, and renters achieve their property goals. 
+        With experienced agents and deep local knowledge, we make navigating Chicago’s real estate market simple and rewarding.
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER CTA -->
+  <footer class="bg-red-600 text-white py-12 text-center">
+    <h3 class="text-xl font-bold">Ready to Move in Chicago?</h3>
+    <p class="mt-2">Join hundreds of happy clients who found their dream homes with Chicago RealEstate.</p>
+    <a href="#contact" class="mt-6 inline-block px-6 py-3 bg-white text-red-600 font-semibold rounded-lg shadow">Contact Us Today</a>
+    <p class="mt-6 text-sm">© 2025 Chicago RealEstate. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
